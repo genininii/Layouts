@@ -1,0 +1,29 @@
+*{ box-sizing: border-box; }
+
+.container{ 
+  display: grid; 
+  grid-template-columns: 140px 1fr 140px; 
+  grid-template-rows: auto 1fr 1fr auto; 
+  grid-template-areas: 
+    "Cabecera Cabecera Cabecera"
+    "L1 Cuerpo R1"
+    "L2 Cuerpo R1"
+    "Pie Pie Pie";
+  height: 100vh; 
+  gap: 10px; 
+}
+
+.item{ 
+  background-color: gray; 
+  padding: 15px; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+}
+
+.Cabecera{ grid-area: Cabecera; }
+.L1{ grid-area: L1; }
+.L2{ grid-area: L2; }
+.Cuerpo{ grid-area: Cuerpo; }
+.R1{ grid-area: R1; }
+.Pie{ grid-area: Pie; }
